@@ -51,6 +51,7 @@
     virtualHosts.redirectorBook = {
       serverName = "learn.lucio.surf";
       enableACME = true;
+      http2 = false;
       listen = [
         {
           addr = "194.13.81.46";
@@ -71,6 +72,7 @@
       root = "/var/www/book";
       enableACME = true;
       onlySSL = true;
+      http2 = false;
       listen = [
         {
           ssl = true;
@@ -95,6 +97,7 @@
     virtualHosts.redirector = {
       serverName = "lucio.surf";
       enableACME = true;
+      http2 = false;
       listen = [
         {
           addr = "194.13.81.46";
@@ -114,6 +117,7 @@
       serverName = "lucio.surf";
       enableACME = true;
       onlySSL = true;
+      http2 = false;
       listen = [
         {
           ssl = true;
