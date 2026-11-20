@@ -30,7 +30,7 @@ vim.keymap.set('n', '<leader>tcb', [[:Task start cmake build<cr>]], { silent = t
 vim.keymap.set('n', '<leader>tcB', [[:Task start cmake build_all<cr>]], { silent = true })
 vim.keymap.set('n', '<leader>tcr', [[:Task start cmake run<cr>]], { silent = true })
 vim.keymap.set('n', '<leader>tcd', [[:Task start cmake debug<cr>]], { silent = true })
-vim.keymap.set('n', '<leader>tct', [[:Task start cmake test<cr>]], { silent = true })
+vim.keymap.set('n', '<leader>tct', [[:Task start cmake ctest<cr>]], { silent = true })
 vim.keymap.set('n', '<leader>tck', [[:Task start cmake clean<cr>]], { silent = true })
 
 vim.keymap.set('n', '<leader>trp', [[:Task set_module_param cargo]], { silent = true })
