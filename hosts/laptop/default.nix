@@ -20,7 +20,8 @@
     kdePackages.kcalc
     vesktop
     osu-lazer-bin
-    #audacity
+    kdePackages.kmines
+    audacity
     losslesscut-bin
     libreoffice-qt
     xournalpp
