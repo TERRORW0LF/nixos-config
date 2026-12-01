@@ -32,6 +32,8 @@
     libreoffice-qt
     xournalpp
     krita
+    freecad
+    pkgsRocm.blender
     simple-scan
     piper
     oversteer

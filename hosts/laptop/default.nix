@@ -26,6 +26,8 @@
     libreoffice-qt
     xournalpp
     krita
+    freecad
+    pkgsRocm.blender
     simple-scan
     hunspell
     hunspellDicts.en_US
