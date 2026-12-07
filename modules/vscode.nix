@@ -5,7 +5,7 @@ let
     (import (
       builtins.fetchGit {
         url = "https://github.com/nix-community/nix-vscode-extensions";
-        rev = "df89bf3ab92545d6932675cf9d742cb0e687f428";
+        rev = "f70f0cb9134062b89c8c83e03ce5ad88691db877";
       }
     )).extensions.${system};
   extensionsList =
