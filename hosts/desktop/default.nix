@@ -25,6 +25,7 @@
       extraLibraries = pkgs: [ ];
       extraPkgs = pkgs: [ ];
     })
+    deadlock-mod-manager
     osu-lazer-bin
     audacity
     losslesscut-bin
