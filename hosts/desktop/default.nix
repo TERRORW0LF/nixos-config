@@ -35,6 +35,7 @@
     krita
     freecad
     pkgsRocm.blender
+    orca-slicer
     simple-scan
     piper
     oversteer

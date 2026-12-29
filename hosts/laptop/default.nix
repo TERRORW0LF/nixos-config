@@ -28,6 +28,7 @@
     krita
     freecad
     pkgsRocm.blender
+    orca-slicer
     simple-scan
     hunspell
     hunspellDicts.en_US
